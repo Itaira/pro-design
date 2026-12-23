@@ -7,6 +7,6 @@ A Claude Code skill, packaged for sharing. Start with the [README](../README.md)
 - `references/client.md` and `references/legal.md` are the client option, with `tools/launch.mjs` as its launch check. They open only for `/pro-design client …`.
 - `skills/hallmark/` is the checker `check.sh` runs, unchanged.
 - `install.sh` copies both skills into `~/.claude/skills`, backs up older copies, and downloads Transitions from its author, whose license doesn't allow passing it on.
-- `docs/images/` holds the README showcase: animated WebP recordings and stills of the example pages, which are not in this repository. The businesses in them are invented.
+- `docs/images/` holds the README showcase: animated WebP recordings and stills (the hive dashboard was rebuilt from zero on 2026-12-23) of the example pages, which are not in this repository. The businesses in them are invented.
 
 State on 2026-12-23: tested on a Mac. Linux and Windows are untested.

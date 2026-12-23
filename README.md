@@ -30,19 +30,25 @@ Hearing loss often starts with quiet, high sounds like *s*, *f* and *th*, so tho
 
 The bakery follows the visitor's clock. The word on the glass (לחם, "bread") fills out as opening time gets closer.
 
-### A dashboard that stays calm
+### A dashboard you can stand in
 
-![A dashboard titled "3 hives need you today". Three red charts stand out from nine quiet green ones, with details for hive 4 on the right](docs/images/hives.webp)
+![A beehive dashboard set in a real meadow. The sun crosses the grass as the pointer moves along the day, bees leave the hives as threads of light, a swarm pours out of hive 4 at 11:40 and settles in an apple tree, and the view moves in on that hive](docs/images/hives.webp)
 
-Work screens don't need a show. Healthy beehives draw almost the same line every day, so the beekeeper sees the broken ones at a glance, and the headline says how many there are.
+A beekeeper judges a hive by its traffic, so the dashboard is the meadow itself and every flight is a thread of light. Busy hives glow. Hive 9 barely flies, and hive 11 has gone silent. Move along the day at the bottom and the sun moves with you, until hive 4 swarms at 11:40 and its bees settle in the apple tree.
+
+![Hive 4 up close: when it swarmed, what happened, what to bring, a button to add it to the round, and the swarm hanging in the tree beside it](docs/images/hives-close.webp)
+
+It's still a tool. The headline says how many hives need a visit, each problem comes with what to bring, and one button plans the whole round. The meadow was rendered in Blender once for every hour of the day, and the page draws the wind, the bees and the swarm live.
+
+Dashboards stay quiet unless you ask for more. This one was asked to be bold.
 
 ### On a phone
 
 | Bakery | Clinic | Dashboard |
 |---|---|---|
-| ![The bakery on a phone, with the letters stacked down the screen](docs/images/phone-bakery.webp) | ![The clinic on a phone](docs/images/phone-hearing.webp) | ![The dashboard on a phone, starting with the hive that needs attention](docs/images/phone-hives.webp) |
+| ![The bakery on a phone, with the letters stacked down the screen](docs/images/phone-bakery.webp) | ![The clinic on a phone](docs/images/phone-hearing.webp) | ![The dashboard on a phone, looking down the rows of hives from the end of the meadow](docs/images/phone-hives.webp) |
 
-The phone gets its own composition. The bakery's letters stack, and the dashboard opens on the hive with the problem.
+The phone gets its own composition. The bakery's letters stack, and the dashboard looks at the same meadow from its narrow end, so all twelve hives fit.
 
 ### What changed when it learned to be bolder
 
