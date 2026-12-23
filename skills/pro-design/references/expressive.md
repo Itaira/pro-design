@@ -51,6 +51,7 @@ For a public page, before building:
 A 2 or lower in **Only this**, **Stop** or **Mood** is out: that's the idea, and polish won't save it. A low **Depth** or **Clear** is craft, and step 4 fixes it. Highest total wins; a tie goes to **Only this**.
 
 4. **Optimize the winner before building the page.** Take the best single part of each loser if it serves the winner's idea. Then name its two lowest scores and raise them, look again, and repeat until every score is 4 or more. Three rounds at most; still stuck means the idea is wrong, so take the runner-up.
+5. **Then sketch the winner at 390px**, still before building. Same world and mood, its own composition: the part of the scene a phone shows best, with touch or scroll instead of hover. A still picture of the scene is fine; if only text on a flat color is left, it failed: recompose it, don't simplify it. The phone never changes which idea wins, and the desktop never gets simpler to match it.
 
 Put the scores in the report, one line each, with why the losers lost.
 

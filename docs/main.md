@@ -9,4 +9,6 @@ A Claude Code skill, packaged for sharing. Start with the [README](../README.md)
 - `install.sh` copies both skills into `~/.claude/skills`, backs up older copies, and downloads Transitions from its author, whose license doesn't allow passing it on.
 - `docs/images/` holds the README showcase: animated WebP recordings and stills (the hive dashboard was rebuilt from zero on 2026-12-23) of the example pages, which are not in this repository. The businesses in them are invented.
 
+- The winning sketch gets a phone version after the scoring, so the phone can't push the choice toward safer ideas (`references/expressive.md`, section 3).
+
 State on 2026-12-23: tested on a Mac. Linux and Windows are untested.

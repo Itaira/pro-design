@@ -66,6 +66,33 @@ async function visit(name, width, height) {
   const slide = await first.evaluate(() => document.querySelectorAll('input[type=range],[role=slider],[aria-roledescription=carousel],.swiper,.slick-slider,.embla,.splide').length);
   if (slide) note(`LOOK ${slide} slider(s) or carousel(s). Keep one only if visitors came to set that value or browse that set`);
 
+  // Phone only: small text lying on other small text. A note, never a FAIL: overlap can be the design, so big type and pinned bars are skipped.
+  if (width < 700) {
+    const found = new Set(), scan = async (page, when = '') => (await page.evaluate(() => {
+      const lines = [], hits = [], pinned = (e) => { for (let n = e; n; n = n.parentElement) if (/fixed|sticky/.test(getComputedStyle(n).position) || n.tagName === 'DIALOG') return n; return null; };
+      const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      for (let n; (n = walk.nextNode());) {
+        const e = n.parentElement; if (!n.data.trim() || /^(SCRIPT|STYLE|NOSCRIPT)$/.test(e.tagName) || parseFloat(getComputedStyle(e).fontSize) >= 48 || !e.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
+        const range = document.createRange(); range.selectNodeContents(n); const pin = pinned(e);
+        for (const r of range.getClientRects()) if (r.width > 4 && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth) lines.push({ e, r, pin, t: n.data.trim().slice(0, 24) });
+      }
+      lines.forEach((a, i) => lines.slice(i + 1).forEach((b) => {
+        if (a.pin !== b.pin || a.e.contains(b.e) || b.e.contains(a.e)) return;
+        const x = Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left), y = Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top);
+        if (x > 4 && y > 0.3 * Math.min(a.r.height, b.r.height)) hits.push(`"${a.t}" and "${b.t}"`);
+      }));
+      return hits;
+    }).catch(() => [])).forEach((h) => found.add(`${h}${when}`));
+    const deep = await first.evaluate(() => document.documentElement.scrollHeight);
+    for (let y = 0; y < Math.min(deep, 8000); y += 700) { await first.evaluate((t) => scrollTo({ top: t, behavior: 'instant' }), y); await wait(250); await scan(first); }
+    if (local && await first.evaluate((s) => { const e = document.querySelector(s); return !!e && e.tagName === 'BUTTON' && !(e.form && e.type === 'submit'); }, action)) {
+      const after = await open(); await after.evaluate((s) => document.querySelector(s).click(), action); await wait(900);
+      await scan(after, ' (after the main action)'); await after.close();
+    }
+    await first.evaluate(() => scrollTo({ top: 0, behavior: 'instant' }));
+    if (found.size) note(`LOOK text overlaps on the phone, fine only if you meant it: ${[...found].slice(0, 4).join('; ')}${found.size > 4 ? `; ${found.size - 4} more` : ''}`);
+  }
+
   // The main action: big enough, and usable from the keyboard with a visible focus mark.
   const size = await first.evaluate((s) => { const r = document.querySelector(s)?.getBoundingClientRect(); return r && [Math.round(r.width), Math.round(r.height)]; }, action);
   if (size) {
