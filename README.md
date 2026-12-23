@@ -130,6 +130,10 @@ If you already have a skill called `pro-design` or `hallmark`, the installer mov
 
 **Remove it:** delete `~/.claude/skills/pro-design` and `~/.claude/skills/hallmark`.
 
+## License
+
+pro-design is free to use, change and share, also for paid work, under the [MIT license](LICENSE). The parts made by others keep their own licenses, listed below.
+
 ## Credits
 
 - [Hallmark](skills/hallmark) is the checker behind `check.sh` (MIT, Hallmark contributors).
