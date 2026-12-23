@@ -1,13 +1,15 @@
 ---
 name: pro-design
-description: Design, build or restyle web and app UI (page, landing, dashboard, screen, chart, component, animation) so it looks like a professional designer made it, not AI or a template. Picks from 9 tested UI libraries. Use for any visual UI work.
-argument-hint: "<what to design> | fix <path or url>"
+description: Design, build or restyle web and app UI (page, landing, dashboard, screen, chart, component, animation) so it looks like a professional designer made it, not AI or a template. Picks from 9 tested UI libraries. Use for any visual UI work. `/pro-design client <business>` adds an interview, a legal step, business tools, a chosen number of versions and launch checks.
+argument-hint: "<what to design> | fix <path or url> | client <business>"
 model: best
 ---
 
 # Pro Design
 
 Read, direct, build, prove. Open a reference only when a step names it, and never the guide of a library you didn't pick.
+
+**Client option.** Only when the request starts with `client`, or the user asks for the client option: read `references/client.md` and run its steps around this workflow (interview, legal, business tools, a chosen number of versions, launch check). In every other case ignore that file, `legal.md` and `launch.mjs`, and go straight to §1.
 
 ## 1. Read
 **Asked to `fix` a design?** Run the §5 checks on it first. List what works and must stay, then the three problems that hurt visitors most. Fix only those, keep the brand, and compare before and after at the same sizes. Skip the sketches and the competitor check unless a new direction is wanted.
