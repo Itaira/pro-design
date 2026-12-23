@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Sheet</title><style>body{margin:0;background:#6b5a4a}canvas{display:block}</style><script type="module">
+import { Pen } from './ink.js'; const q = new URLSearchParams(location.search), m = await import(`./art/${q.get('f')}.js`), W = +(q.get('w') || 1200), H = +(q.get('h') || 800);
+const c = document.createElement('canvas'); c.width = W; c.height = H; document.body.append(c); const g = c.getContext('2d');
+for (const a of JSON.parse(q.get('p'))) { const [name, x, y, s = 1, arg, rot = 0] = a, d = arg === undefined || arg === null ? m[name] : m[name](arg); g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); d.draw(new Pen(g, 7)); g.restore(); } document.title = 'done';
+</script>
