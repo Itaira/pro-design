@@ -32,7 +32,7 @@ Hearing loss often starts with quiet, high sounds like *s*, *f* and *th*, so tho
 
 | | |
 |---|---|
-| ![Ingrid, half a woman behind a counter, says: Also Tove. Well. That saves ink.](docs/images/better-half-ingrid.webp) | ![Mr. Knock, half a comedian, waits by a door for the end of his own joke](docs/images/better-half-knock.webp) |
+| ![Ingrid, half a woman behind a counter, says: That's odd. It says Tove here as well.](docs/images/better-half-ingrid.webp) | ![Mr. Knock, half a comedian, waits by a door for the end of his own joke](docs/images/better-half-knock.webp) |
 | ![Tove and her dog in front of a painted evening sky, with a bright cut coming down it. The tag says: saw the sky in half](docs/images/better-half-sky.webp) | ![Tove rides the dog along a real harbor at night, in the snow](docs/images/better-half-harbor.webp) |
 
 The skill made all of it in code: the ink drawings, the lamps, the lettering, the voices and the music. There are no image files in the game except its cover. [How it was made](#how-the-better-half-was-made)
@@ -131,7 +131,7 @@ The legal step is a starting point and doesn't replace a lawyer. The interview, 
 4. **Build.** One finished minute first, then the rest.
 5. **Prove.** Bots check the balance, a script plays it like a stranger, and the three weakest things get fixed.
 
-Every part has its own professional: writer, game designer, engineer, feel designer, art director, world builder, scene producer, interface designer and tester. In a large game they work at the same time as separate agents.
+Every part has its own professional: writer, game designer, engineer, feel designer, art director, world builder, sound designer, scene producer, interface designer and tester. In a large game they work at the same time as separate agents.
 
 It picks the engine by the game: browser, Godot, Unity or Unreal, small engines for stories and retro games, or its own [C++ starter](skills/pro-design/tools/game/native) with SDL3, bgfx, Jolt Physics, glm, flecs, Dear ImGui, spdlog, fmt, FreeType and HarfBuzz.
 
@@ -141,7 +141,7 @@ It was the first game to go through every step, with a person as the client. The
 
 | Who | What they did here |
 |---|---|
-| **Writer** | Wrote the town, the people and the secret before anything was drawn. |
+| **Writer** | Wrote the town, the people and the secret before anything was drawn. Later rewrote the whole script, because everybody spoke in clever one-liners, and [the writer's guide](skills/pro-design/references/game/story.md) now explains how to avoid that. |
 | **Game designer** | Found one action that carries the game: saw something in half, then use a half. What you ride decides how you move. |
 | **Art director** | Settled on a toy theater, with ink drawings on flat cut-outs under real lamps. The pen is now [part of the skill](skills/pro-design/tools/game/ink.js). |
 | **Scene producer** | Planned every scene before it was built, and reviewed it afterwards as a storyboard. |

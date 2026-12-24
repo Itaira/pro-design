@@ -16,7 +16,8 @@ You are the **director**: you hold the vision, brief everyone, and cut. Each par
 | Engineer | Engine choice, architecture, input, speed, saves | `game/tech.md` |
 | Feel designer | Controls, camera, impact, timing, effects | `game/feel.md` |
 | Art director | The look, characters, places, light, animation | `game/art.md` |
-| World builder | Levels, words, music, sound | `game/world.md` |
+| World builder | Levels, places, words | `game/world.md` |
+| Sound designer | Effects, voices, the sound of each place, music, the mix, silence | `game/sound.md` |
 | Scene producer | Staging: camera, light, movement, sound and small details of every moment worth remembering | `game/scene.md` |
 | Interface designer | Menus, on-screen display, type | `SKILL.md`, `game/art.md` |
 | Tester | Bots, play tests, the honest verdict | `game/test.md` |
@@ -88,7 +89,7 @@ Run the tester's file. Then judge your own captures as a player who paid: name t
 - **Look**: neon on black, glowing circles and squares, emoji, a grid floor, a gradient title over a glass panel, stock models that never met before, pixels of different sizes, everything lit evenly, everything the same amount of detailed.
 - **Feel**: the same shake and burst for every event, movement with no weight, text that floats up for everything, an instant stop.
 - **Sound**: none, plain synth beeps, one sound repeated exactly, a loop that ends in a click.
-- **Words**: a lore wall before play, "In a world where…", names like *Echoes of*, *Neon* or *Shadow*, a tutorial in paragraphs, jokes in every button.
+- **Words**: a lore wall before play, "In a world where…", names like *Echoes of*, *Neon* or *Shadow*, a tutorial in paragraphs, jokes in every button, characters who all talk in short clever punchlines.
 
 ## 6. Hand over
 Where to play it and how to run it, the numbers worth changing and what they do, what the tests found, what's a placeholder, what isn't tested (real players, phones, controllers), and what you'd do next. Art, sound and code from others go into `CREDITS.md` with their licenses. Uploading or publishing the game needs a clear yes.

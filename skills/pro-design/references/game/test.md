@@ -31,7 +31,7 @@ Use someone who knows nothing: a subagent given only the address and "play this 
 Compare with `docs/game.md`. The gap is the work list.
 
 ## 4. Look and listen
-Hold play captures beside the style frame. Do they belong to one world? Is the danger clear in gray? Watch the video without sound, then listen without looking.
+Do the script test from `story.md`. Hold play captures beside the style frame. Do they belong to one world? Is the danger clear in gray? Watch the video without sound, then listen without looking.
 
 ## 5. Real people, before calling it fun
 Bots measure balance, not joy. Write one page the user can run with five people: hand it over, say nothing, watch hands and faces, note the first smile and the first sigh, then ask "what were you trying to do?" and "what would you tell a friend?". Fix what two or more share. Never invent results.

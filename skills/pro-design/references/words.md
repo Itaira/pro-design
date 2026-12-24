@@ -1,5 +1,7 @@
 # Words: copy a person would have written
 
+For characters in a game or a story, see "How people talk" in `game/story.md`.
+
 The design makes the impression; the words have to be believed. Copy sounds generated when every line tries to be quotable: three-word sentences, "not this, but that", a wink at the end of each item.
 
 ## How to write it

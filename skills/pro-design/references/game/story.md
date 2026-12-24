@@ -62,6 +62,18 @@ Players need to know where they are, what they want, what's dangerous and what's
 - **Give the place a moment.** On arrival, let the player stop: a wide view, a sound, one thing moving far away.
 - Talk comes in short turns, the player can answer or walk off, and those who want more can ask.
 
+## How people talk
+Writing sounds generated when every line is a small epigram: two short balanced sentences with a twist in the second, a dry joke to end each turn, and everyone equally witty. "One of his shoes is polished. The other one never has been." is a caption by a clever author. A child would say it to him: "Mister? You've only polished one of your shoes." And he'd answer: "Have I? Then please don't tell the others." Now the same detail is a conversation, and it shows us two people.
+
+- **A line does something**: asks, begs, teases, hides, complains, gives an order. If it only observes, let the picture say it or give it to someone who wants something from it.
+- **Say what this person could know**, in words they'd use at their age, in their job, in that mood.
+- **Whole sentences, joined the way people join them**: because, so, but, and then. Short ones are for shock, and work because the others aren't short.
+- **Each one talks differently.** A clerk explains the procedure, a nervous man starts again, a child asks why. Note it in `docs/story.md` as how they build a sentence, not as "dry" or "short", which turns everyone into the same comedian.
+- **Few jokes**, from the people who'd make them. Riddles about the plot are not depth: if the player needs a fact, someone says it plainly.
+- Signs, tickets and forms read like real ones.
+
+**Script test.** Print all the lines without the game. Cover the names: can you tell who's talking? Read them aloud with someone else's voice in mind. Mark every line you could print on a poster, and keep one or two in an act.
+
 ## Craft that usually helps
 - Know what really happened, on one page, even if the game never says it. Mysteries fall apart without this, and players feel it.
 - Put a fact the player can't do without in more than one place. The rest can be missed.
