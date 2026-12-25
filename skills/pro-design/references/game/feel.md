@@ -24,6 +24,8 @@ Pick what the moment deserves. A small event gets one or two of these, the bigge
 | **Sound**: a sharp start, a body, a tail that says where you are | Same frame |
 | **Quiet** afterward, so the next one lands | Half a second |
 
+**Hold back just before a reward.** A lid that sticks, a note that waits, half a second of quiet: the same prize feels twice as big.
+
 Shake grows from a `trauma` value and always fades. Give players a switch for shake, flashes and slow motion, and never flash more than three times a second.
 
 ## Life between the actions

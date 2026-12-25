@@ -10,16 +10,18 @@ export const RIDE = {
   spring: { seat: 0.98, max: 3.1, acc: 14, stop: 12, jump: 10.7 },
   wheels: { seat: 0.62, max: 7.6, acc: 5.5, stop: 1.6, jump: 3.1 },
   legs: { seat: 1.18, max: 2.2, acc: 12, stop: 12, jump: 0 },
+  feet: { seat: 1.5, max: 5.4, acc: 20, stop: 20, jump: 6.6 }, // her own, before
   dog: { seat: 1.5, max: 8.4, acc: 9, stop: 11, jump: 8.4 },
 };
 // seat: where a top sits on it. tops: what the hand or a bottom gains.
-export const KIND = { horse: { bottom: 'horse' }, chair: { bottom: 'spring', top: 'back' }, lamp: { bottom: 'wheels', top: 'light' }, cage: { bottom: 'stand', top: 'flutter' }, gent: { bottom: 'legs', top: 'plant' }, door: {}, slip: { top: 'words' }, biscuit: { bottom: 'dog' } };
+export const KIND = { horse: { bottom: 'horse' }, chair: { bottom: 'spring', top: 'back' }, lamp: { bottom: 'wheels', top: 'light' }, cage: { bottom: 'stand', top: 'flutter' }, gent: { bottom: 'legs', top: 'plant' }, door: {}, slip: { top: 'words' }, biscuit: { bottom: 'dog' }, own: { bottom: 'feet' } };
 
 // Rooms. ground: [from, to, height]. zones: where one landing ends and the next begins, for putting things back.
 export const STORE = {
   name: 'store', ground: [[-3, 21, 0], [21, 28.3, 2.6], [30.1, 37.5, 2.6], [37.5, 42.4, 0], [47.8, 64, 0]], start: 1.2, saw: 6.4, exit: 60.6, dark: [25.2, 32], zones: [21, 29.2, 37.5, 45],
   things: [{ kind: 'horse', x: 3.6 }, { kind: 'door', x: 11.2 }, { kind: 'gent', x: 14 }, { kind: 'chair', x: 17.8 }, { kind: 'lamp', x: 23.4 }, { kind: 'cage', x: 33 }, { kind: 'chair', x: 39.6 }],
 };
+export const HOME = { name: 'home', ground: [[-3, 80, 0]], start: 5, wall: 12.6, zones: [], things: [] };
 export const CLOAK = { name: 'cloak', ground: [[-3, 38, 0]], start: 0.5, exit: 35.4, wall: 33.6, zones: [], things: [{ kind: 'lamp', x: 17.6 }, { kind: 'chair', x: 21.6 }, { kind: 'gent', x: 25.4 }, { kind: 'horse', x: 28.6 }] };
 export const KNOCK = { name: 'knock', ground: [[-3, 46, 0]], start: 0.5, exit: 42, wall: 36.4, zones: [], things: [] };
 export const HOOKS = { name: 'hooks', ground: [[-3, 30, 0], [30, 37, 2.6], [39.4, 46, 2.6], [46, 52, 5.2], [52, 82, 0]], start: 0.5, exit: 79, dark: [18, 56], zones: [30, 38.4, 46, 52], things: [{ kind: 'lamp', x: 8 }, { kind: 'chair', x: 25.6 }] };
@@ -30,7 +32,7 @@ export const height = (L, x) => { for (const [a, b, h] of L.ground) if (x >= a &
 // carry: what she brings from the last room: { base: 'spring', saw: true }
 export function newToy({ seed = 1, level = STORE, carry = {}, spots = [] } = {}) {
   let id = 1; const L = { ...level }, things = L.things.map((t) => ({ id: id++, kind: t.kind, part: t.kind === 'door' ? 'door' : 'bottom', trait: KIND[t.kind].bottom, joined: !KIND[t.kind].top ? null : `${t.kind}`, sealed: !!KIND[t.kind].top && t.kind !== 'gent', x: t.x, y: height(L, t.x), vx: 0, vy: 0, cut: 0, dir: 1, open: 0, flap: 0 }));
-  const base = carry.base && { id: id++, kind: { spring: 'chair', wheels: 'lamp', legs: 'gent', horse: 'horse', dog: 'biscuit' }[carry.base], part: 'bottom', trait: carry.base, joined: null, sealed: false, x: L.start, y: 0, vx: 0, vy: 0, cut: 0, dir: 1, open: 0, flap: 0 }; if (base) things.push(base);
+  const base = carry.base && { id: id++, kind: { spring: 'chair', wheels: 'lamp', legs: 'gent', horse: 'horse', dog: 'biscuit', feet: 'own' }[carry.base], part: 'bottom', trait: carry.base, joined: null, sealed: false, x: L.start, y: 0, vx: 0, vy: 0, cut: 0, dir: 1, open: 0, flap: 0 }; if (base) things.push(base);
   return { L, spots, seed, r: random(seed, 3), t: 0, phase: 'play', things, nextId: id, saw: !!carry.saw, still: false, falls: 0, cuts: 0, joins: 0, caught: 0,
     me: { x: L.start, y: height(L, L.start), vx: 0, vy: 0, face: 1, base: base?.id ?? null, hold: null, ground: true, air: 0, safe: L.start, want: 0, wantFor: 0, sawing: null, act: false }, count: { state: 'none', t: 0, x: 0, breath: 0, holding: false, wait: 20, from: 1.7, to: 9.5 } };
 }
@@ -42,7 +44,7 @@ const fluttering = (s) => s.me.hold && thing(s, s.me.hold).trait === 'flutter';
 
 // What the one button would do now, and to what. The picture shows this, so there is never a surprise about the button itself.
 export function offer(s) {
-  const m = s.me, near = (t, k = 0) => Math.abs(t.x - m.x) < TUNE.reach + k && Math.abs(t.y - m.y) < 1.6, far = (q) => Math.abs(q.x - m.x) + ((q.x - m.x) * m.face < -0.3 ? 0.7 : 0) + (q.id && (thing(s, q.id).later ?? 0) > s.t ? 1.5 : 0), by = (l) => l.sort((a, b) => far(a) - far(b))[0]; // what she faces comes first, what she just put down comes last, so pressing again goes through a pile
+  const m = s.me, near = (t, k = 0) => Math.abs(t.x - m.x) < TUNE.reach + k && Math.abs(t.y - m.y) < 1.6, far = (q) => Math.abs(q.x - m.x) + ((q.x - m.x) * m.face < -0.3 ? 0.7 : 0) + ((thing(s, q.id)?.later ?? 0) > s.t ? 1.5 : 0), by = (l) => l.sort((a, b) => far(a) - far(b))[0]; // what she faces comes first, what she just put down comes last, so pressing again goes through a pile
   if (s.phase !== 'play' || ['walk', 'lean', 'leave', 'caught'].includes(s.count.state)) return null;
   const busy = m.sawing && thing(s, m.sawing); if (busy && near(busy, 1.2)) return { act: 'cut', id: busy.id, x: busy.x, y: busy.y, also: null }; // nobody interrupts a cut
   if (!s.saw && s.L.saw && Math.abs(s.L.saw - m.x) < 1.9 && m.base) return { act: 'saw', x: s.L.saw, y: 2.7 };

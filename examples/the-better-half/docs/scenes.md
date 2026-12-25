@@ -1,13 +1,16 @@
 # Scenes of the pilot, planned by the scene producer
 
-Tension: `box ▂▅█` · `storeroom ▁▂▃▂▃` · `cloakroom ▂▁▅█▂` · `corridor ▁▂▄▅` · `hooks ▂▃▆` · `Biscuit ▁▂▁` · `street ▃▆█` · `window ▁▂▄█▁`
+Tension: `Thursday ▂▁▂▃` · `box ▂▅█` · `storeroom ▁▂▃▂▃` · `cloakroom ▂▁▅█▂` · `corridor ▁▂▄▅` · `hooks ▂▃▆` · `Biscuit ▁▂▁` · `street ▃▆█` · `window ▁▂▄█▁`
 
 Two actions carry the whole pilot. **Holding still** is dread with Ormond, then tenderness with Biscuit Back, then helplessness at the window. **Cutting** is clever in the storeroom, then a shock on the ticket, then freedom through the painted sky.
 
-The theme is a small waltz with four notes missing. Nobody mentions it. At the end Father hums it, and skips the same four.
+The theme is a small waltz with four notes missing. We hear it whole only once, in the kitchen, where Father explains that the four notes are her name. At the end he hums it, and skips them.
+
+**What pulls the player on:** the goal is said aloud and shown on paper whenever it changes, again after nine seconds of standing still, and on the pause screen. The things worth telling at supper reward looking around: four or five come by themselves, and the rest are for the curious. At the window she has a number of things to tell, and nobody to tell them to.
 
 | # | Scene | In → out | The one image | Light | The sound, and the silence | The hand | Small things, and which one matters later |
 |---|---|---|---|---|---|---|---|
+| 0 | **Thursday** (`home.js`) | Safe → a hand goes up | Her odd socks on Father's shoes, dancing | Firelight indoors, then blue snow and street lamps, then the red mouth of the theater | A waltz hummed whole. Outside, only steps in snow, until the bell strikes half past four | Dance, lay three plates, ask questions, put your hand up | **"14 Tar Lane" on the collar** · the fire is lit · Else doesn't remember practicing · Biscuit won't go near the theater |
 | 1 | **The box** | Proud → caught | A thin line of stage light across black, with her eyes in it | Only the crack in the box. It turns gold when the saw comes | An audience heard through wood. Everything stops for "Are you sure?" | You whisper the answer. A cough covers it, and you can't read what you said | Ormond's shoes pass the crack; one shines, one doesn't · someone laughs too late · **what she whispered** |
 | 2 | **The storeroom** | Shock → clever | A small girl without legs, a lamp, and a rocking horse in between | One lamp each few steps, except the third | Wood settling. The waltz comes in when she sits on the horse | Drag, ride, cut | **Calm footprints** · dust everywhere but on her box · the banister squeezes |
 | 3 | **Ingrid's counter** | Funny → too late | Half a woman stamping a form for half a girl | One warm desk lamp in a tall dark room | Stamp, stamp. The bell cuts a word in two | Choose what to answer. Then put yourself together as furniture | The form is already filled in · **"Name of the person staying"** · a child's rhyme under the counter |

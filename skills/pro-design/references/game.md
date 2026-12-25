@@ -89,6 +89,7 @@ Run the tester's file. Then judge your own captures as a player who paid: name t
 - **Look**: neon on black, glowing circles and squares, emoji, a grid floor, a gradient title over a glass panel, stock models that never met before, pixels of different sizes, everything lit evenly, everything the same amount of detailed.
 - **Feel**: the same shake and burst for every event, movement with no weight, text that floats up for everything, an instant stop.
 - **Sound**: none, plain synth beeps, one sound repeated exactly, a loop that ends in a click.
+- **Story**: the disaster arrives before anybody we'd miss; a goal like "find out the truth" that nobody could picture reaching.
 - **Words**: a lore wall before play, "In a world where…", names like *Echoes of*, *Neon* or *Shadow*, a tutorial in paragraphs, jokes in every button, characters who all talk in short clever punchlines.
 
 ## 6. Hand over

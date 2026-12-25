@@ -26,7 +26,9 @@ Games made with `core.js` can `expose()` their state for `?test`, so the same to
 Other engines: the same questions, asked by a script inside the game. Every level loads, a bot can finish it, nothing logs an error, pictures are saved from fixed places.
 
 ## 3. Fresh eyes
-Use someone who knows nothing: a subagent given only the address and "play this for a while", or yourself working only from the pictures. Write down, minute by minute: what do I think I should do, what did I try, what did I feel. Then answer: What was the game about? What was the best moment? When was I bored, lost or cheated? Would I play again tomorrow, and why?
+Use someone who knows nothing: a subagent given only the address and "play this for a while", or yourself working only from the pictures. Write down, minute by minute: what do I think I should do, what did I try, what did I feel. Then answer: What was the game about? What was the best moment? When was I bored, lost or cheated? What did I want, why did it matter, and what would happen if I failed? Would I play again tomorrow, and why?
+
+Ask the wanting questions again after two minutes and after ten. "I don't know" is the first thing to fix, before any polish.
 
 Compare with `docs/game.md`. The gap is the work list.
 

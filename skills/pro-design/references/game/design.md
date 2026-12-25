@@ -35,10 +35,21 @@ Pick the two or three that fit the problem. None is a checklist.
 - Offer help without shame (aim help, slower speed, skipping), and keep a harder way for people who want it.
 
 ## The first five minutes
-Play within seconds. Let the first danger be harmless, the first success quick, and the first real choice early. Teach one thing at a time, inside the world, at the moment it's useful, then take the help away. Show something they can't do yet. Test by watching someone who wasn't told anything.
+Play within seconds. Let the first danger be harmless, the first success quick, and the first real choice early. Teach one thing at a time, inside the world, at the moment it's useful, then take the help away. Show something they can't do yet. In a story, the first minutes can be gentle, if the hands are busy and something is slightly wrong. Test by watching someone who wasn't told anything.
+
+## What keeps them playing
+Take what suits the type of game, and leave the rest. A puzzle story lives on curiosity, an arcade game on the next try, a cozy game on coming back.
+- **The next step is always visible**, and finishing it opens a bigger one. Solving one jam shows the next jam: that chain is the engine of every "just five more minutes".
+- **New before stale.** Bring in a new tool, rule, place or twist just before the current one is used up. When there's nothing new to add, make the game shorter.
+- **A quick way back.** After a loss, seconds to the next real try, keeping what was learned.
+- **Choices that stay in the head.** Builds, loadouts and routes worth thinking about in the shower. If one is clearly best, it isn't a choice.
+- **Surprise in what they get, fairness in what it costs.** Rare finds and odd combinations delight; when progress hangs on a dice roll, they feel cheated.
+- **Collecting with a reason inside the story.** Forty feathers are a chore. Things she wants to tell her family at supper are not.
+- **Stopping places.** Clear milestones and a personal best let people leave happy, and that's why they return. Rotating visitors, a ghost of a friend's run, or a moment worth showing somebody can bring them back too.
+- **Never by pressure**: no energy bars, countdowns made up to hurry them, lost streaks, or paying to skip a pain the game caused.
 
 ## Rewards and progress
-The best reward is a new thing to do, then a new place, then a new look, then a bigger number. Percent upgrades that nobody can feel are bookkeeping. In an economy, write where everything comes from and where it goes, then let bots play a hundred hours of it. **Money:** what's sold never fixes a pain the game made on purpose. No hidden odds, fake timers or pressure, and extra care with children.
+The best reward is a new thing to do, then a new place, then a new look, then a bigger number. Percent upgrades that nobody can feel are bookkeeping. In an economy, write where everything comes from and where it goes, then let bots play a hundred hours of it. **Money:** what's sold never fixes a pain the game made on purpose. No hidden odds, and extra care with children.
 
 ## Together
 Decide what players do *to* each other and *for* each other. Kindness needs a tool (a ping, a gift, a revive) and rudeness needs an answer. Test with two real people early, because bots can't tell you if it's fun to be there. If it has to work online, tell the engineer before the first line of code.

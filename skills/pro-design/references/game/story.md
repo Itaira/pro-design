@@ -53,6 +53,24 @@ Take the one impossible thing and follow it into ordinary life. If people can be
 - **If it should unsettle**, read `game/creepy.md`: find the one fear at the root, and let the world grow from it.
 - **Their own words**: names, a greeting, a swear, a saying, a rhyme. Few, and clear from the way they're used.
 
+## Before the trouble: give them something to lose
+The usual hurry is to open on the disaster. It's exciting, but the player doesn't care yet, because they never met what was lost. Let them live in it first, for as long as it stays interesting.
+- **Ordinary life with hands in it.** A dance, a table to lay, a walk through town. The player does it, enjoys it, and meets the people by helping them. If the hero will lose their legs, let the player run.
+- **One small thing wrong**, seen early and passed over, so the calm has an edge. A friend has lost her violin and doesn't mind.
+- **The world explains itself through its people.** Neighbors talk about what the strange thing did for *them*. Each believes something a little different.
+- **In phases, not in a lump.** Home, then the street, then the rules of the strange place once the player is asking for them. Let players put optional questions in any order, and make sure the two or three facts they need come up anyway.
+
+**The goal, plainly.** The hero says it out loud in everyday words: what, where, by when. Say it again whenever it changes, and keep it one key away. A mystery can hide the reason; it shouldn't hide what to do next.
+
+**The drive** is why they can't put it down. Find which of these your story has:
+- something loved, that the player has touched and can picture getting back
+- a clock that costs something real and personal at each step, better than a number running down
+- hope with a catch: it can be done, but
+- something to carry to the end: a promise, a gift, things to tell somebody at supper
+- signs along the way that it's getting closer, or worse
+
+Then let the ending of a part answer the goal in a way that makes them want the next one more.
+
 ## Explaining it
 Players need to know where they are, what they want, what's dangerous and what's odd, and soon. They'll enjoy hearing it when they already want to know.
 - **Make them curious, then answer half.** Leave one stranger thing hanging.
@@ -82,6 +100,6 @@ Writing sounds generated when every line is a small epigram: two short balanced 
 - Worn paths: it was a dream, they were dead all along, the monster is their trauma, the missing person is family. Walk one only if you know where yours turns off.
 
 ## Before showing it
-Tell it aloud in a minute. Does anyone care before the secret? Is the secret moving, or only clever? Offering several? Lay them side by side: if they share a shape, a kind of ending or a kind of hero, change one until they don't.
+Tell it aloud in a minute. Does anyone care before the secret? Can they say what the hero wants, why today, and what it costs to fail? Is the secret moving, or only clever? Offering several? Lay them side by side: if they share a shape, a kind of ending or a kind of hero, change one until they don't.
 
 **Files**: `docs/story.md` keeps what the team needs to build: what really happened, the people and how each one talks, the world and its rules, a written opening scene, the order things come out, the details that return, and each scene in a line with what the player does and feels.

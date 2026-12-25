@@ -26,12 +26,13 @@ Hearing loss often starts with quiet, high sounds like *s*, *f* and *th*, so tho
 
 [![A trailer. A saw of light crosses a crack with two eyes in it. A tall magician tidies a girl's hair while she pretends to be furniture. She rides a wooden dog down a painted street, joins its two halves, saws the sky open, and looks through a lit window](docs/images/better-half.webp)](https://the-better-half.vercel.app)
 
-**The Better Half.** A magician sawed Tove in half, and her legs went home without her. She rides whatever she can find, saws things in two to see what's inside, and tries to get home before dinner.
+**The Better Half.** On Thursdays there's fish at six, and everybody brings one thing to tell. Then a magician saws Tove in half, and her legs go home without her. She rides whatever she can find, saws things in two to see what's inside, and tries to get home before the magician has counted her three times.
 
-**[Play the first act](https://the-better-half.vercel.app)** in your browser. It's made for a keyboard, and has touch buttons for a phone held sideways. It has nine scenes and takes about 15 minutes if you never get stuck, so expect longer. Turn the sound on.
+**[Play the first act](https://the-better-half.vercel.app)** in your browser. It's made for a keyboard, and has touch buttons for a phone held sideways. It has ten scenes and takes about half an hour. Turn the sound on.
 
 | | |
 |---|---|
+| ![Tove dances in the kitchen, standing on her father's shoes, while her mother and the dog watch](docs/images/better-half-dance.webp) | ![On a snowy street Tove asks her friend Else about the violin. Behind them hang the magician's posters](docs/images/better-half-lane.webp) |
 | ![Ingrid, half a woman behind a counter, says: That's odd. It says Tove here as well.](docs/images/better-half-ingrid.webp) | ![Mr. Knock, half a comedian, waits by a door for the end of his own joke](docs/images/better-half-knock.webp) |
 | ![Tove and her dog in front of a painted evening sky, with a bright cut coming down it. The tag says: saw the sky in half](docs/images/better-half-sky.webp) | ![Tove rides the dog along a real harbor at night, in the snow](docs/images/better-half-harbor.webp) |
 
@@ -141,7 +142,7 @@ It was the first game to go through every step, with a person as the client. The
 
 | Who | What they did here |
 |---|---|
-| **Writer** | Wrote the town, the people and the secret before anything was drawn. Later rewrote the whole script, because everybody spoke in clever one-liners, and [the writer's guide](skills/pro-design/references/game/story.md) now explains how to avoid that. |
+| **Writer** | Wrote the town, the people and the secret before anything was drawn. Later rewrote the whole script, because everybody spoke in clever one-liners, and [the writer's guide](skills/pro-design/references/game/story.md) now explains how to avoid that. Then added a playable evening at home before the trouble, so there's something to lose and a reason to hurry. |
 | **Game designer** | Found one action that carries the game: saw something in half, then use a half. What you ride decides how you move. |
 | **Art director** | Settled on a toy theater, with ink drawings on flat cut-outs under real lamps. The pen is now [part of the skill](skills/pro-design/tools/game/ink.js). |
 | **Scene producer** | Planned every scene before it was built, and reviewed it afterwards as a storyboard. |
